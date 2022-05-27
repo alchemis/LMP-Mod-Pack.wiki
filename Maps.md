@@ -6,6 +6,7 @@ To make a map for your mod:
 5.  Done!
 
 A better way to make maps/events is coming soon™!
+
 Note: if your map is an edit of a vanilla (or modded) one, only the tiles/events that are different from the base map will be loaded, this means that different mods that edit the same map are compatible by default, unless they edit the same event or the same tile, in which case the one loaded last will be the one in the game.
 
 Known limitations:

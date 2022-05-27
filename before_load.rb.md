@@ -1,0 +1,2 @@
+This file (if it exists) is loaded by the ModLoader before mods are actually loaded, and can be used for a variety of purposes.
+The version included in ExampleSelectiveOverwrite showcases the usage of ModLoadHandlers to decide whether content should be loaded or not, and serves as a boilerplate to make your own.

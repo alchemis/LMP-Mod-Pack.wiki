@@ -1,5 +1,5 @@
-# mod_settings.ini
 This is a normal .ini file, and follows its syntax, with a few caveats.
+* Lines that start with "[" are headers, and must also end with "]"
 * Lines that start with "#" are considered comments and ignored, with the caveat that you cannot start a comment in the middle of a line.
 * Comma separated values are loaded as an array (even if its just one comma!)
 * Values that are numbers are loaded as ints.

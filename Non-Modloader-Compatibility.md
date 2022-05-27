@@ -7,4 +7,4 @@ I might make it so that scripts in the mods folder are detected as individual mo
 ## Content mods:
 **You can:**
 * Install them as normal, this will make the content from them be loaded as if it were vanilla.
-* Convert them to an Modloader mod, this will require some fiddling with files, you can find the instructions for each file on this wiki.
+* Convert them to an Modloader mod, this will require some fiddling with files, you can find the instructions for each file on this wiki, if you need help with this you can contact me directly on Discord or the Reborn forums.

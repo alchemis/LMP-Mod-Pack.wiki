@@ -2,5 +2,6 @@ Each mod has a path_redirects property, which contains a hash with vanilla file 
 It is possible to overwrite vanilla graphics, in two ways.
 * In the pokemon.txt file, you can set the "ModdedGraphics" key to 1 or true, which will force the game to load the graphics from the mod folder, even if those graphics are present in the vanilla game.
 * In script, add any path that you wish to overwrite to your mod's path_redirects, by doing 
+
 `my_mod = $Modlist.index{|mod| mod.name == "MyModName"} 
 my_mod.path_redirects[old_path] = new_path`

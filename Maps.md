@@ -1,9 +1,10 @@
 To make a map for your mod:
-1.  open Pokemon Reborn in RPG Maker XP
-2.  make the map/edit the map that you want then save
-3.  Go to the Data folder in your Reborn install and copy the map that you made/edited plus MapInfos.rxdata into your mod /Maps folder
-4.  Make sure you have that map defined in mod_settings.ini
-5.  Done!
+1.  Make a copy of pokemon reborn for your modded maps
+2.  Open it in RPG Maker XP
+3.  Make the map/edit the map that you want then save
+4.  Go to the Data folder in your Reborn install and copy the map that you made/edited plus MapInfos.rxdata into your mod /Maps folder
+5.  Make sure you have that map defined in mod_settings.ini
+6.  Done!
 
 A better way to make maps/events is coming soon™!
 
